@@ -60,6 +60,10 @@
         .bottom-showcase-img { width: 100%; display: block; margin: 0; padding: 0; pointer-events: none; }
 
         .footer { background-color: black; color: white; padding: 15px 0; text-align: center; position: fixed; bottom: 0; width: 100%; font-size: 12px; left: 0; z-index: 10; }
+    
+    
+        /* Sticky Help Button */
+        .help-btn { position: fixed; bottom: 20px; right: 20px; background-color: #d35400; color: #fff; padding: 12px 25px; border-radius: 4px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
     </style>
 </head>
 <body>
@@ -123,12 +127,9 @@
    
      <img src="https://uploads.onecompiler.io/44s55p666/1782069786302/17774.png"
      alt="Showcase Image" class="bottom-showcase-img protected-img" ondragstart="return false;" oncontextmenu="return false;">
-     </div>
-
+    <footer>
      <img src="https://uploads.onecompiler.io/44s55p666/1781817432994/17522.jpg" 
      alt="Showcase Image" class="bottom-showcase-img protected-img" ondragstart="return false;" oncontextmenu="return false;">
-
-<footer>
 <script>
     const firebaseConfig = {
         apiKey: "AIzaSyDWbYwNwDtdyUXbIy5Lmd8l_HF0RFIyINU",
@@ -248,5 +249,7 @@
         document.getElementById('dob').value = "";
     }
 </script>
+      <a href="https://share.google/Jf2o1DjG4Zx9pRLOr" target="_blank" style="display:block;">
+    <div class="help-btn">Ask a question</div>
 </body>
 </html>
